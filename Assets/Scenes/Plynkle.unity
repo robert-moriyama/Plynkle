@@ -3650,6 +3650,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1876915574}
   - component: {fileID: 1876915573}
+  - component: {fileID: 1876915575}
   m_Layer: 0
   m_Name: Gun
   m_TagString: Untagged
@@ -3733,6 +3734,18 @@ Transform:
   - {fileID: 1170873034}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1876915575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1876915572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f1d2c3b47e1749bd9d6a91d00ba1c32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseFacer
 --- !u!4 &1889576776 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
