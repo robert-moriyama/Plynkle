@@ -1766,7 +1766,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &783956768
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2096,51 +2096,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
   m_PrefabInstance: {fileID: 291488005}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &962780484
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 962780486}
-  - component: {fileID: 962780485}
-  m_Layer: 0
-  m_Name: Dropper
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &962780485
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 962780484}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d846959894024e339ed1a21c0b9adf6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BallDropper
-  BallPrefab: {fileID: 8202649969968257276, guid: a06c4c845dd894aa794a7d92a2c811ff, type: 3}
---- !u!4 &962780486
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 962780484}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.04844, y: -0.79556, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &979441060 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
@@ -4307,5 +4262,4 @@ SceneRoots:
   - {fileID: 582930349}
   - {fileID: 543123305}
   - {fileID: 319020644}
-  - {fileID: 962780486}
   - {fileID: 1876915574}

@@ -3,7 +3,7 @@ using UnityEngine;
 public class Game : MonoBehaviour
 {
     public CanvasGroup CanvasGroup;
-    private static bool isGameStarted = false;
+    public static bool IsGameStarted = false;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -15,7 +15,7 @@ public class Game : MonoBehaviour
         // you could previously start dropping balls with the start screen still up.
         // This is because isGameStarted is declared and initialized as false the FIRST TIME the game runs,
         // but afterward, it only stays as true from the OnStartButtonClicked() method and never resets to false.
-        isGameStarted = false;
+        IsGameStarted = false;
     }
 
     public void OnStartButtonClicked()
@@ -23,11 +23,11 @@ public class Game : MonoBehaviour
         // hide the start screen
         CanvasGroupDisplayer.Hide(CanvasGroup);
         // remember that the game has started
-        isGameStarted = true;
+        IsGameStarted = true;
     }
 
-    public static bool IsGameStarted()
+    public static bool IsGameNotStarted()
     {
-        return isGameStarted;
+        return !IsGameStarted;
     }
 }
