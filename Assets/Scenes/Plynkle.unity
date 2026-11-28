@@ -3651,6 +3651,8 @@ GameObject:
   - component: {fileID: 1876915574}
   - component: {fileID: 1876915573}
   - component: {fileID: 1876915575}
+  - component: {fileID: 1876915577}
+  - component: {fileID: 1876915576}
   m_Layer: 0
   m_Name: Gun
   m_TagString: Untagged
@@ -3746,6 +3748,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f1d2c3b47e1749bd9d6a91d00ba1c32, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseFacer
+--- !u!114 &1876915576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1876915572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89c9a7fe3480c40708793e05b8ad0c2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Launcher
+  ProjectilePrefab: {fileID: 8202649969968257276, guid: a06c4c845dd894aa794a7d92a2c811ff, type: 3}
+--- !u!114 &1876915577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1876915572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22eb0f1f47e87445abd81172dba8973c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseLauncher
+  Launcher: {fileID: 1876915576}
 --- !u!4 &1889576776 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
