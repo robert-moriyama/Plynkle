@@ -11,8 +11,9 @@ GameObject:
   - component: {fileID: 532322973808752002}
   - component: {fileID: 3975388066370326461}
   - component: {fileID: -3224526989145885897}
+  - component: {fileID: 95677744706004149}
   m_Layer: 0
-  m_Name: PegBlue
+  m_Name: Peg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -129,3 +130,22 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.36
+--- !u!114 &95677744706004149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7685465045206456133}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e263b964fc544e8830908d54f576b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Peg
+  Sprites:
+  - {fileID: 21300000, guid: 9b7ff10e37d544c95ad411ab8389da58, type: 3}
+  - {fileID: 21300000, guid: 2d6e62e8f033a4bf1a61e5c0012c42f5, type: 3}
+  - {fileID: 21300000, guid: 940941f140e5041e29fbd1f7b3862c2f, type: 3}
+  BlueSprite: {fileID: 21300000, guid: 9b7ff10e37d544c95ad411ab8389da58, type: 3}
+  RedSprite: {fileID: 21300000, guid: 940941f140e5041e29fbd1f7b3862c2f, type: 3}
+  GreenSprite: {fileID: 21300000, guid: 2d6e62e8f033a4bf1a61e5c0012c42f5, type: 3}
