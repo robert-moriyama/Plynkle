@@ -2,14 +2,13 @@ using UnityEngine;
 
 public class Game : MonoBehaviour
 {
-    public CanvasGroup CanvasGroup;
+    public UI UI;
     public static bool IsGameStarted = false;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // show the start screen
-        CanvasGroupDisplayer.Show(CanvasGroup);
+        UI.ShowStartScreen();
         
         // Not in the video, but added because if you try to run the game multiple times,
         // you could previously start dropping balls with the start screen still up.
@@ -20,9 +19,7 @@ public class Game : MonoBehaviour
 
     public void OnStartButtonClicked()
     {
-        // hide the start screen
-        CanvasGroupDisplayer.Hide(CanvasGroup);
-        // remember that the game has started
+        UI.HideStartScreen();
         IsGameStarted = true;
     }
 

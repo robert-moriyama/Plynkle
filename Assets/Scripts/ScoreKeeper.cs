@@ -7,7 +7,6 @@ public static class ScoreKeeper
     public static void Add(int amount)
     {
         score += amount;
-        MonoBehaviour.print(string.Format("Score : {0}", score));
     }
 
     public static int GetScore()
