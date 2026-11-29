@@ -2049,6 +2049,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3286134058131658641, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
+      propertyPath: Points
+      value: 50
+      objectReference: {fileID: 0}
     - target: {fileID: 8655123960512479374, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_Name
       value: SlotCollider4
@@ -2466,6 +2470,10 @@ PrefabInstance:
     - target: {fileID: 3023411782533201871, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3286134058131658641, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
+      propertyPath: Points
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 8655123960512479374, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_Name
@@ -3223,6 +3231,10 @@ PrefabInstance:
     - target: {fileID: 3023411782533201871, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3286134058131658641, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
+      propertyPath: Points
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 8655123960512479374, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_Name
@@ -5515,6 +5527,10 @@ PrefabInstance:
     - target: {fileID: 3023411782533201871, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3286134058131658641, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
+      propertyPath: Points
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 8655123960512479374, guid: b64785edace38473ea9304eb9ae6fc9c, type: 3}
       propertyPath: m_Name
