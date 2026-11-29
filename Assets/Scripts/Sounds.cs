@@ -2,15 +2,35 @@ using UnityEngine;
 
 public class Sounds : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public AudioClip CannonClip;
+    public AudioClip PegDestroyedClip;
+    public AudioClip PegHitClip;
+    public AudioClip FireworksClip;
+    
+    private AudioSource audioSource;
+
+    public void Awake()
     {
-        
+        audioSource = GetComponent<AudioSource>();
+    }
+    
+    public void PlayCannonSound()
+    {
+        audioSource.PlayOneShot(CannonClip);
     }
 
-    // Update is called once per frame
-    void Update()
+    public void PlayPegDestroyedSound()
     {
-        
+        audioSource.PlayOneShot(PegDestroyedClip);
+    }
+    
+    public void PlayPegHitSound()
+    {
+        audioSource.PlayOneShot(PegHitClip);
+    }
+
+    public void PlayFireworksSound()
+    {
+        audioSource.PlayOneShot(FireworksClip);
     }
 }

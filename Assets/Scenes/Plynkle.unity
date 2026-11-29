@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.38211
@@ -184,6 +188,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.88211
@@ -241,6 +249,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.88211
@@ -303,6 +315,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.38211
@@ -526,6 +542,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.88211
@@ -583,6 +603,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.38211
@@ -640,6 +664,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.88211
@@ -702,6 +730,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.38211
@@ -759,6 +791,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.11789
@@ -1110,6 +1146,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.38211
@@ -1212,6 +1252,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.38211
@@ -1411,6 +1455,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.88211
@@ -1761,6 +1809,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.61789
@@ -2094,6 +2146,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.61789
@@ -2458,6 +2514,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.88211
@@ -2515,6 +2575,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.38211
@@ -2744,6 +2808,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.11789
@@ -2816,6 +2884,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.38211
@@ -2875,6 +2947,152 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
   m_PrefabInstance: {fileID: 291488005}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &952979036
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 952979039}
+  - component: {fileID: 952979038}
+  - component: {fileID: 952979037}
+  m_Layer: 0
+  m_Name: Sounds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &952979037
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952979036}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.651
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &952979038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952979036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcff242a2fff04fa2aad317e0f65bd7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Sounds
+  CannonClip: {fileID: 8300000, guid: 4ab7ff5a312b8499db43fde891cdff57, type: 3}
+  PegDestroyedClip: {fileID: 8300000, guid: a1ed254660dfc487686ca02d3a17faf3, type: 3}
+  PegHitClip: {fileID: 8300000, guid: ae60a0f8bb9d04d5d8cefbe3f3fb3675, type: 3}
+  FireworksClip: {fileID: 8300000, guid: f6ca48e4b21f645eea3f4bfd8642fb9a, type: 3}
+--- !u!4 &952979039
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952979036}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.17037, y: -1.06651, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &979441060 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
@@ -2888,6 +3106,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.38211
@@ -2945,6 +3167,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.88211
@@ -3228,6 +3454,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.11789
@@ -3285,6 +3515,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.61789
@@ -3427,6 +3661,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.11789
@@ -3484,6 +3722,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.61789
@@ -3653,6 +3895,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.38211
@@ -3710,6 +3956,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.61789
@@ -4141,6 +4391,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.61789
@@ -4255,6 +4509,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.11789
@@ -4312,6 +4570,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.61789
@@ -4369,6 +4631,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.88211
@@ -4426,6 +4692,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.88211
@@ -4483,6 +4753,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1570346835}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.38211
@@ -4545,6 +4819,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.88211
@@ -4602,6 +4880,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.11789
@@ -4659,6 +4941,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.11789
@@ -4716,6 +5002,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.88211
@@ -4917,6 +5207,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.88211
@@ -5111,6 +5405,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.38211
@@ -5296,6 +5594,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseLauncher
   Launcher: {fileID: 1876915576}
+  Sounds: {fileID: 952979038}
 --- !u!4 &1889576776 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
@@ -5309,6 +5608,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.61789
@@ -5366,6 +5669,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.88211
@@ -5520,6 +5827,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.88211
@@ -5577,6 +5888,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 648101563}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.88211
@@ -5967,6 +6282,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1913624071}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.88211
@@ -6024,6 +6343,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1003699763}
     m_Modifications:
+    - target: {fileID: 95677744706004149, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 952979038}
     - target: {fileID: 532322973808752002, guid: 9f752bb1f7b6c44d59b3936b5c3aa1a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.11789
@@ -6212,3 +6535,4 @@ SceneRoots:
   - {fileID: 1876915574}
   - {fileID: 1933727637}
   - {fileID: 2064922489}
+  - {fileID: 952979039}
