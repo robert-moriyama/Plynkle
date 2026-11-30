@@ -147,3 +147,4 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 2d6e62e8f033a4bf1a61e5c0012c42f5, type: 3}
   - {fileID: 21300000, guid: 940941f140e5041e29fbd1f7b3862c2f, type: 3}
   Sounds: {fileID: 0}
+  RingParticlePrefab: {fileID: 5735370377405622587, guid: d7893dfd4c6414dd9b3390d738399a86, type: 3}
