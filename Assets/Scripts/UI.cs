@@ -4,7 +4,8 @@ using UnityEngine;
 public class UI : MonoBehaviour
 {
     public TMP_Text ScoreText;
-    public CanvasGroup CanvasGroup;
+    public CanvasGroup StartMenuCanvasGroup;
+    public CanvasGroup GuiCanvasGroup;
     
     public void ShowScore(int score)
     {
@@ -13,11 +14,21 @@ public class UI : MonoBehaviour
 
     public void ShowStartScreen()
     {
-        CanvasGroupDisplayer.Show(CanvasGroup);
+        CanvasGroupDisplayer.Show(StartMenuCanvasGroup);
     }
 
     public void HideStartScreen()
     {
-        CanvasGroupDisplayer.Hide(CanvasGroup);
+        CanvasGroupDisplayer.Hide(StartMenuCanvasGroup);
+    }
+
+    public void ShowGuiScreen()
+    {
+        CanvasGroupDisplayer.Show(GuiCanvasGroup);
+    }
+
+    public void HideGuiScreen()
+    {
+        CanvasGroupDisplayer.Hide(GuiCanvasGroup);
     }
 }

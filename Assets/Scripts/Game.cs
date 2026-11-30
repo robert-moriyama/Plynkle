@@ -20,6 +20,7 @@ public class Game : MonoBehaviour
     public void OnStartButtonClicked()
     {
         UI.HideStartScreen();
+        UI.ShowGuiScreen();
         IsGameStarted = true;
     }
 

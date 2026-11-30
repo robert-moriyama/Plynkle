@@ -4143,6 +4143,7 @@ GameObject:
   - component: {fileID: 1447081377}
   - component: {fileID: 1447081379}
   - component: {fileID: 1447081378}
+  - component: {fileID: 1447081380}
   m_Layer: 5
   m_Name: Panel-GUI
   m_TagString: Untagged
@@ -4208,6 +4209,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1447081376}
   m_CullTransparentMesh: 1
+--- !u!225 &1447081380
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1447081376}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!4 &1472784652 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7629380201304247567, guid: dc854a7b95aab48f487688d5493f3dca, type: 3}
@@ -6145,7 +6158,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI
   ScoreText: {fileID: 391450249}
-  CanvasGroup: {fileID: 783956771}
+  StartMenuCanvasGroup: {fileID: 783956771}
+  GuiCanvasGroup: {fileID: 1447081380}
 --- !u!4 &2064922489
 Transform:
   m_ObjectHideFlags: 0
